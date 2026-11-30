@@ -173,3 +173,122 @@ This project is open-source and available under the MIT License.
 ---
 
 ⭐ If you found this project useful, consider giving it a star on GitHub!
+
+
+
+📚 Graph Algorithms
+
+This repository contains implementations and explanations of four important graph algorithms used in Graph Theory, Data Structures, and Algorithms (DSA).
+
+The project covers Minimum Spanning Trees, Shortest Path Algorithms, and Optimization Problems.
+
+📌 Topics Covered
+1. Kruskal's Algorithm
+Kruskal's Algorithm is a Greedy Algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph.
+It selects edges in increasing order of weight.
+It avoids cycles using the Disjoint Set Union (DSU) data structure.
+
+Time Complexity: O(E log E)
+
+Applications:
+
+Network design
+Road construction
+Electrical wiring networks
+2. Prim's Algorithm
+Prim's Algorithm is a Greedy Algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph.
+It starts from any vertex and repeatedly selects the minimum-weight edge connecting the MST to a new vertex.
+
+Time Complexity:
+
+Using Adjacency Matrix: O(V²)
+Using Min Heap and Adjacency List: O(E log V)
+
+Applications:
+
+Network optimization
+Connecting cities with minimum cost
+Designing communication networks
+3. Floyd–Warshall Algorithm
+Floyd–Warshall is a Dynamic Programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph.
+It supports negative edge weights but does not support negative-weight cycles.
+It updates shortest distances by considering each vertex as an intermediate vertex.
+
+Time Complexity: O(V³)
+
+Space Complexity: O(V²)
+
+Applications:
+
+All-pairs shortest path problems
+Network routing
+Finding shortest distances between cities
+4. Travelling Salesman Problem (TSP)
+The Travelling Salesman Problem is a well-known combinatorial optimization problem.
+The objective is to find the shortest possible route that visits every city exactly once and returns to the starting city.
+TSP is an NP-hard problem.
+
+Common Approaches:
+
+Brute Force
+Dynamic Programming (Held–Karp Algorithm)
+Branch and Bound
+Approximation Algorithms
+
+Time Complexity:
+
+Brute Force: O(n!)
+Dynamic Programming: O(n² × 2ⁿ)
+
+Applications:
+
+Delivery route optimization
+Logistics and transportation
+Circuit board manufacturing
+Route planning
+📊 Algorithm Comparison
+Algorithm	Technique	Purpose	Time Complexity
+Kruskal's	Greedy	Minimum Spanning Tree	O(E log E)
+Prim's	Greedy	Minimum Spanning Tree	O(E log V)*
+Floyd–Warshall	Dynamic Programming	All-Pairs Shortest Path	O(V³)
+Travelling Salesman	Optimization	Minimum Hamiltonian Tour	O(n² × 2ⁿ)**
+
+* Prim's complexity assumes an adjacency list with a binary min-heap.
+
+** Travelling Salesman complexity refers to the Held–Karp dynamic programming approach.
+
+🛠️ Technologies Used
+Programming Language: C++ / Java / Python (as applicable)
+Data Structures: Graphs, Priority Queue, Arrays, Matrices
+Algorithms: Greedy, Dynamic Programming, Graph Traversal
+🎯 Learning Objectives
+Understand graph representation and traversal.
+Learn Greedy Algorithm techniques.
+Understand Minimum Spanning Trees.
+Implement shortest path algorithms.
+Explore Dynamic Programming concepts.
+Solve real-world graph optimization problems.
+🚀 How to Use
+Clone this repository:
+bash
+git clone https://github.com/your-username/graph-algorithms.git
+
+Navigate to the project directory:
+bash
+cd graph-algorithms
+
+Open the required algorithm folder.
+Compile and run the program according to the programming language used.
+📖 Conclusion
+
+These four algorithms are fundamental concepts in Graph Theory and Algorithm Design.
+
+Kruskal's and Prim's Algorithms help find Minimum Spanning Trees.
+Floyd–Warshall Algorithm finds shortest paths between all pairs of vertices.
+Travelling Salesman Problem focuses on finding an optimal tour with minimum travel cost.
+
+Understanding these algorithms helps build a strong foundation in Data Structures and Algorithms (DSA).
+
+⭐ If you find this repository helpful, don't forget to give it a star!
+
+Happy Coding! 💻🚀
